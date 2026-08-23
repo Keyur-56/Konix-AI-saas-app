@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Sekuya&family=Varela+Round&display=swap');
+
+@import "tailwindcss";
+
+*{
+  font-family: "Varela Round", sans-serif;
+}
+
+@theme{
+  --color-primary: #008ac3
+}
+
+.reset-tw, .reset-tw * {
+  all: revert !important
+}
+
+.cl-drawerRoot{
+  z-index: 10;
+}
